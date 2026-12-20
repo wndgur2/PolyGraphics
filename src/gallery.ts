@@ -701,6 +701,8 @@ export function buildGallery(lib: Library, issues: Issue[]): string {
   return `<!doctype html>
 <meta charset="utf-8">
 <title>PolyGraphics gallery</title>
+<!-- Usage metrics (self-hosted Umami). Counts only on the production host. -->
+<script defer src="https://stats.129-225-193-173.sslip.io/m.js" data-website-id="adc3af78-5c4b-4fc7-a5c0-036b87bb5429" data-domains="poly-graphics.vercel.app"></script>
 <style>
   :root { color-scheme: dark; --bg:#0d0f14; --panel:#151824; --line:#232838; --dim:#5b6575; --mut:#9aa4b2; --acc:#8fd0ff; --side:212px; }
   * { box-sizing: border-box; margin: 0; }
