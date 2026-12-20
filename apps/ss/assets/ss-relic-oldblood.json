@@ -1,9 +1,12 @@
 {
   "id": "ss.relic.oldblood",
   "name": "Old blood",
-  "description": "A puddle of blood that dried a long time ago: a flat irregular pool, the crust wine-dark with a lighter rim of the same red where it thinned at the edge, three rust-brown patches where the crust has lifted and gone matte, and one crack across it with its lower lip caught by the light. One small fresh drop sits on the upper-right edge, the only bright wet thing on the plate. The relic stops the ruins handing out Rares — the good blood has already been spilt and set — so the pool is old and the drop is what is left. The centre is kept the same value as the rim and broken up with the flakes so that a dark pool with a lighter edge does not read as a hole in the panel.",
+  "description": "A puddle of blood that dried a long time ago: a flat irregular pool, the crust wine-dark with a lighter rim of the same red where it thinned at the edge, three rust-brown patches where the crust has lifted and gone matte, and one crack across it with its lower lip caught by the light. One small fresh drop sits on the upper-right edge, the only bright wet thing on the plate. The relic stops the ruins handing out Rares \u2014 the good blood has already been spilt and set \u2014 so the pool is old and the drop is what is left. The centre is kept the same value as the rim and broken up with the flakes so that a dark pool with a lighter edge does not read as a hole in the panel. Legibility pass: the flakes carry it. The pool was left wine-dark on purpose \u2014 brightened to clear the plate it read as fresh blood and the drop stopped being the only wet thing here \u2014 so the three rust-brown patches were grown instead, which is the same sentence this description already makes: the matte lifted crust is what a pool this old has to show. Says pass: a dried pool holds no part of what this find does. Three rungs of the ruins' own ladder sit over it now, cold to hot, and the cold one has dried to a crust \u2014 the shelf the find takes off the table, said in the inks every badge's rim already wears.",
   "tags": [
     "relic"
+  ],
+  "says": [
+    "finds"
   ],
   "size": [
     32,
@@ -287,28 +290,28 @@
         "kind": "poly",
         "points": [
           [
-            -7.4,
-            0.4
+            -9.09,
+            0.51
           ],
           [
-            -4.6,
-            -1.8
+            -4.75,
+            -2.9
           ],
           [
-            -1.4,
-            -1.2
+            0.21,
+            -1.97
           ],
           [
-            -2.4,
-            1.4
+            -1.34,
+            2.06
           ],
           [
-            -5.8,
-            2.2
+            -6.61,
+            3.3
           ]
         ]
       },
-      "fill": "$rust.light"
+      "fill": "$rust.light2"
     },
     {
       "id": "flake_b",
@@ -316,28 +319,28 @@
         "kind": "poly",
         "points": [
           [
-            3.2,
-            2.6
+            2.1,
+            2.16
           ],
           [
-            6.6,
-            1.6
+            7.37,
+            0.61
           ],
           [
-            8.4,
+            10.16,
             3.4
           ],
           [
-            5.6,
-            5.0
+            5.82,
+            5.88
           ],
           [
-            2.2,
-            4.4
+            0.55,
+            4.95
           ]
         ]
       },
-      "fill": "$rust.light"
+      "fill": "$rust.light2"
     },
     {
       "id": "flake_c",
@@ -345,20 +348,20 @@
         "kind": "poly",
         "points": [
           [
-            -5.4,
-            3.8
+            -6.23,
+            3.41
           ],
           [
-            -2.8,
-            3.4
+            -2.2,
+            2.79
           ],
           [
-            -2.6,
-            5.2
+            -1.89,
+            5.59
           ],
           [
-            -4.8,
-            5.6
+            -5.29,
+            6.2
           ]
         ]
       },
@@ -419,7 +422,7 @@
           ]
         ]
       },
-      "fill": "$blood.dark"
+      "fill": "$blood"
     },
     {
       "id": "crack",
@@ -578,11 +581,120 @@
         "ry": 0.8
       },
       "fill": "$blood.light2"
+    },
+    {
+      "id": "rung0_o",
+      "at": [
+        -8.6,
+        -10.8
+      ],
+      "shape": {
+        "kind": "circle",
+        "r": 2.9
+      },
+      "fill": "$ink"
+    },
+    {
+      "id": "rung0",
+      "at": [
+        -8.6,
+        -10.8
+      ],
+      "shape": {
+        "kind": "circle",
+        "r": 2.1
+      },
+      "fill": "$rust.dark"
+    },
+    {
+      "id": "rung0_crust",
+      "at": [
+        -8.6,
+        -10.8
+      ],
+      "shape": {
+        "kind": "ring",
+        "r": 2.1,
+        "width": 0.9
+      },
+      "fill": "$rust.light2"
+    },
+    {
+      "id": "rung1_o",
+      "at": [
+        -2.4,
+        -10.8
+      ],
+      "shape": {
+        "kind": "circle",
+        "r": 2.9
+      },
+      "fill": "$ink"
+    },
+    {
+      "id": "rung1",
+      "at": [
+        -2.4,
+        -10.8
+      ],
+      "shape": {
+        "kind": "circle",
+        "r": 2.1
+      },
+      "fill": "$arcane"
+    },
+    {
+      "id": "rung1_lit",
+      "at": [
+        -3.0,
+        -11.5
+      ],
+      "shape": {
+        "kind": "circle",
+        "r": 0.85
+      },
+      "fill": "$arcane.light2"
+    },
+    {
+      "id": "rung2_o",
+      "at": [
+        3.8,
+        -10.8
+      ],
+      "shape": {
+        "kind": "circle",
+        "r": 2.9
+      },
+      "fill": "$ink"
+    },
+    {
+      "id": "rung2",
+      "at": [
+        3.8,
+        -10.8
+      ],
+      "shape": {
+        "kind": "circle",
+        "r": 2.1
+      },
+      "fill": "$ember"
+    },
+    {
+      "id": "rung2_lit",
+      "at": [
+        3.1999999999999997,
+        -11.5
+      ],
+      "shape": {
+        "kind": "circle",
+        "r": 0.85
+      },
+      "fill": "$gold.light2"
     }
   ],
   "variants": {
     "glyph": {
-      "description": "Plate off, object only — the silhouette a collection shows for an entry not yet met.",
+      "description": "Plate off, object only \u2014 the silhouette a collection shows for an entry not yet met.",
       "remove": [
         "plate"
       ]
