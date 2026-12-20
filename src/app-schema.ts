@@ -59,6 +59,21 @@ export const RulesSchema = z.strictObject({
       }),
     )
     .optional(),
+  /**
+   * The beats a drawing may say it does, and the mark each one is drawn with.
+   * Every document the rule reaches has to declare its own beats in `says`,
+   * which is what keeps a roster's visual grammar a grammar rather than a
+   * habit each new drawing is free to miss.
+   */
+  says: z
+    .array(
+      z.strictObject({
+        ...ScopeFields,
+        /** beat → the mark that says it, in one sentence, for whoever draws the next one. */
+        beats: z.record(z.string(), z.string().min(1)),
+      }),
+    )
+    .optional(),
   /** A named part whose colour must stay apart across a category, in ΔE2000. */
   distinct: z.array(z.strictObject({ ...ScopeFields, part: z.string(), minDeltaE: z.number().positive() })).optional(),
   /** Numbers a document promised the game: `"meta.radius": 62` is the divisor the game uses. */
@@ -82,10 +97,44 @@ export const AppManifestSchema = z.strictObject({
     .strictObject({
       /** The floors art is judged on, by name: `readability` and the gallery's ground button read these. */
       ground: z.record(z.string(), assetId).optional(),
+      /**
+       * The plate each badge category is read on, and the part of that plate a
+       * drawing may use. A category named here is not judged against a floor —
+       * it never touches one — but against the plate every one of its documents
+       * wears, which is the thing its glyph has to come off. Requires the
+       * category to declare a `glyph` state: that is what lifts the plate off
+       * so the object can be measured alone.
+       *
+       * `field` is the part of the plate that the drawing is allowed to sit on.
+       * Everything outside it — the rim, and the rounded corners the rim eats —
+       * is not a margin a drawing may lean into: a consumer is free to treat
+       * the rim as its own, and this one does, repainting it per grade and
+       * cutting the glyph silhouette along the same line.
+       *
+       * `doc` is the library document the plate comes from, for a category that
+       * composes one. A category that draws its own plate inline leaves it out,
+       * and then `field` names a part of each document itself: everything up to
+       * and including it is the plate, everything after it is the drawing —
+       * which is the order they are authored in anyway, since a plate that came
+       * second would cover what it is the ground for.
+       */
+      plate: z.record(category, z.strictObject({ doc: assetId.optional(), field: z.string().min(1) })).optional(),
       /** Screen px per authored px — what "game scale" means for this app. */
       scale: z.number().positive().optional(),
-      /** `readability` thresholds: below `sinks` a body is lost in the floor, below `thin` it is marginal. */
-      contrast: z.strictObject({ sinks: z.number().positive(), thin: z.number().positive() }).optional(),
+      /**
+       * `readability` thresholds: below `sinks` a body is lost in the floor,
+       * below `thin` it is marginal. `badge` is the ratio a pixel of a plated
+       * glyph must clear against the plate under it to count as read, and
+       * `badgeLit` the share of the canvas that has to clear it.
+       */
+      contrast: z
+        .strictObject({
+          sinks: z.number().positive(),
+          thin: z.number().positive(),
+          badge: z.number().positive().optional(),
+          badgeLit: z.number().positive().max(1).optional(),
+        })
+        .optional(),
     })
     .optional(),
   rules: RulesSchema.optional(),

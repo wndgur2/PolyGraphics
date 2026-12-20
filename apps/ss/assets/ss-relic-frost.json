@@ -1,23 +1,394 @@
 {
   "id": "ss.relic.frost",
-  "name": "Deep resonance",
-  "description": "Three rings off the same silent point, the outer one heavy where the weapon's is a hairline. The Chirp has no body to compose — it is a sound — so the upgrade is drawn as how far and how hard the sound goes. Polish: the rings no longer fade by alpha — a translucent ring on the dark panel was a blurry ring — but step down in tone from a near-white centre through light, mid and dark frost; each ring sits on an ink ring of its own; the centre disc was grown to meet the inner ring, because a dark gap inside a bright ring was an eye; and the radii were nudged off an even spacing.",
-  "tags": ["relic"],
-  "size": [32, 32],
+  "name": "Resonance",
+  "description": "A standing stone sounding. The chirp comes up from the lower left as one thin arc, and the stone throws back heavier ones on both sides — the find is that cover answers, so the cover is the subject and the sound is what comes off it. Arcs and not closed rings: a closed ring round a bright middle is a target, and rings alone are the weapon.",
+  "tags": [
+    "relic"
+  ],
+  "says": [
+    "more",
+    "wider"
+  ],
+  "size": [
+    32,
+    32
+  ],
   "parts": [
-    {"id": "plate", "use": "ss.lib.relic-plate"},
-    {"id": "wave_far_outline", "shape": {"kind": "ring", "r": 10.9, "width": 4.4}, "fill": "$ink"},
-    {"id": "wave_mid_outline", "shape": {"kind": "ring", "r": 7.4, "width": 5.0}, "fill": "$ink"},
-    {"id": "wave_near_outline", "shape": {"kind": "ring", "r": 4.0, "width": 5.0}, "fill": "$ink"},
-    {"id": "core", "shape": {"kind": "circle", "r": 3.0}, "fill": "$silent"},
-    {"id": "wave_far", "shape": {"kind": "ring", "r": 11.0, "width": 2.4}, "fill": "$frost.dark"},
-    {"id": "wave_mid", "shape": {"kind": "ring", "r": 7.4, "width": 2.6}, "fill": "$frost"},
-    {"id": "wave_near", "shape": {"kind": "ring", "r": 4.0, "width": 2.6}, "fill": "$frost.light"}
+    {
+      "id": "plate",
+      "use": "ss.lib.relic-plate"
+    },
+    {
+      "id": "stone_ink",
+      "shape": {
+        "kind": "poly",
+        "points": [
+          [
+            4.6,
+            11.55
+          ],
+          [
+            4.95,
+            11.5
+          ],
+          [
+            5.26,
+            11.34
+          ],
+          [
+            5.51,
+            11.1
+          ],
+          [
+            5.68,
+            10.79
+          ],
+          [
+            5.75,
+            10.45
+          ],
+          [
+            6.15,
+            1.65
+          ],
+          [
+            4.94,
+            -7.75
+          ],
+          [
+            4.82,
+            -8.12
+          ],
+          [
+            4.59,
+            -8.44
+          ],
+          [
+            1.39,
+            -11.44
+          ],
+          [
+            1.11,
+            -11.63
+          ],
+          [
+            0.79,
+            -11.73
+          ],
+          [
+            0.46,
+            -11.74
+          ],
+          [
+            0.14,
+            -11.65
+          ],
+          [
+            -0.14,
+            -11.48
+          ],
+          [
+            -4.14,
+            -8.08
+          ],
+          [
+            -4.39,
+            -7.78
+          ],
+          [
+            -4.53,
+            -7.42
+          ],
+          [
+            -6.13,
+            0.78
+          ],
+          [
+            -6.15,
+            1.1
+          ],
+          [
+            -5.35,
+            10.5
+          ],
+          [
+            -5.27,
+            10.83
+          ],
+          [
+            -5.09,
+            11.12
+          ],
+          [
+            -4.84,
+            11.35
+          ],
+          [
+            -4.54,
+            11.5
+          ],
+          [
+            -4.2,
+            11.55
+          ]
+        ]
+      },
+      "fill": "$ink"
+    },
+    {
+      "id": "stone",
+      "shape": {
+        "kind": "poly",
+        "points": [
+          [
+            4.6,
+            10.4
+          ],
+          [
+            5.0,
+            1.6
+          ],
+          [
+            3.8,
+            -7.6
+          ],
+          [
+            0.6,
+            -10.6
+          ],
+          [
+            -3.4,
+            -7.2
+          ],
+          [
+            -5.0,
+            1.0
+          ],
+          [
+            -4.2,
+            10.4
+          ]
+        ]
+      },
+      "fill": "$steel"
+    },
+    {
+      "id": "stone_lit",
+      "shape": {
+        "kind": "poly",
+        "points": [
+          [
+            -0.9,
+            10.4
+          ],
+          [
+            -1.4,
+            2.0
+          ],
+          [
+            -0.4,
+            -5.0
+          ],
+          [
+            0.6,
+            -10.6
+          ],
+          [
+            -3.4,
+            -7.2
+          ],
+          [
+            -5.0,
+            1.0
+          ],
+          [
+            -4.2,
+            10.4
+          ]
+        ]
+      },
+      "fill": "$steel.light2"
+    },
+    {
+      "id": "crack",
+      "shape": {
+        "kind": "poly",
+        "points": [
+          [
+            0.98,
+            1.39
+          ],
+          [
+            0.93,
+            1.58
+          ],
+          [
+            0.96,
+            1.78
+          ],
+          [
+            2.16,
+            4.78
+          ],
+          [
+            2.26,
+            4.93
+          ],
+          [
+            2.41,
+            5.04
+          ],
+          [
+            2.59,
+            5.07
+          ],
+          [
+            2.78,
+            5.04
+          ],
+          [
+            2.93,
+            4.94
+          ],
+          [
+            3.04,
+            4.79
+          ],
+          [
+            3.07,
+            4.61
+          ],
+          [
+            3.04,
+            4.42
+          ],
+          [
+            1.92,
+            1.62
+          ],
+          [
+            3.02,
+            -0.59
+          ],
+          [
+            3.08,
+            -0.8
+          ],
+          [
+            3.02,
+            -1.01
+          ],
+          [
+            1.62,
+            -3.81
+          ],
+          [
+            1.51,
+            -3.96
+          ],
+          [
+            1.35,
+            -4.05
+          ],
+          [
+            1.17,
+            -4.07
+          ],
+          [
+            0.99,
+            -4.02
+          ],
+          [
+            0.84,
+            -3.91
+          ],
+          [
+            0.75,
+            -3.75
+          ],
+          [
+            0.73,
+            -3.57
+          ],
+          [
+            0.78,
+            -3.39
+          ],
+          [
+            2.07,
+            -0.8
+          ]
+        ]
+      },
+      "fill": "$steel.dark2"
+    },
+    {
+      "id": "answer_r_0",
+      "at": [
+        0,
+        -1
+      ],
+      "shape": {
+        "kind": "ring",
+        "r": 8.2,
+        "width": 2.0,
+        "from": -42,
+        "to": 42
+      },
+      "fill": "$frost.light2"
+    },
+    {
+      "id": "answer_l_0",
+      "at": [
+        0,
+        -1
+      ],
+      "shape": {
+        "kind": "ring",
+        "r": 8.2,
+        "width": 2.0,
+        "from": 138,
+        "to": 222
+      },
+      "fill": "$frost.light2"
+    },
+    {
+      "id": "answer_r_1",
+      "at": [
+        0,
+        -1
+      ],
+      "shape": {
+        "kind": "ring",
+        "r": 12,
+        "width": 2.0,
+        "from": -42,
+        "to": 42
+      },
+      "fill": "$frost"
+    },
+    {
+      "id": "answer_l_1",
+      "at": [
+        0,
+        -1
+      ],
+      "shape": {
+        "kind": "ring",
+        "r": 12,
+        "width": 2.0,
+        "from": 138,
+        "to": 222
+      },
+      "fill": "$frost"
+    }
   ],
   "variants": {
     "glyph": {
       "description": "Plate off, object only — the silhouette a collection shows for an entry not yet met.",
-      "remove": ["plate"]
+      "remove": [
+        "plate"
+      ]
     }
   }
 }
