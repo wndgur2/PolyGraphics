@@ -18,7 +18,8 @@ permissions:
 
 jobs:
   stale:
-    runs-on: ubuntu-latest
+    # Set the repository variable SELF_HOSTED_RUNNER to a runner label to run there.
+    runs-on: ${{ vars.SELF_HOSTED_RUNNER || 'ubuntu-latest' }}
     steps:
       - uses: actions/stale@v11
         with:
